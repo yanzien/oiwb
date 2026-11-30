@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T18:17:41.369654+08:00",
+  "updated": "2026-12-01T07:32:16.329810+08:00",
   "contests": [
     {
       "id": "cf-2293",
@@ -31,6 +31,17 @@
       "time": "2026-12-08T19:00",
       "oj_type": "CF",
       "rated": false,
+      "reg": false,
+      "problems": []
+    },
+    {
+      "id": "cf-2294",
+      "oj": "Codeforces",
+      "name": "Codeforces Round (Div. 2)",
+      "url": "https://codeforces.com/contest/2294",
+      "time": "2026-12-06T22:35",
+      "oj_type": "CF",
+      "rated": true,
       "reg": false,
       "problems": []
     },
