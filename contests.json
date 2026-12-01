@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T07:32:16.329810+08:00",
+  "updated": "2026-12-01T22:33:23.861489+08:00",
   "contests": [
     {
       "id": "cf-2293",
@@ -37,22 +37,11 @@
     {
       "id": "cf-2294",
       "oj": "Codeforces",
-      "name": "Codeforces Round (Div. 2)",
+      "name": "Codeforces Round 1139 (Div. 2)",
       "url": "https://codeforces.com/contest/2294",
-      "time": "2026-12-06T22:35",
+      "time": "2026-12-05T22:35",
       "oj_type": "CF",
       "rated": true,
-      "reg": false,
-      "problems": []
-    },
-    {
-      "id": "cf-2286",
-      "oj": "Codeforces",
-      "name": "Kotlin Heroes: Practice 15",
-      "url": "https://codeforces.com/contest/2286",
-      "time": "2026-12-01T22:30",
-      "oj_type": "CF",
-      "rated": false,
       "reg": false,
       "problems": []
     }
