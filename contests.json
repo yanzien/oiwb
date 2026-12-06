@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T14:00:41.144860+08:00",
+  "updated": "2026-12-06T23:53:08.713684+08:00",
   "contests": [
     {
       "id": "cf-2293",
@@ -7,6 +7,17 @@
       "name": "Educational Codeforces Round 197 (Rated for Div. 2)",
       "url": "https://codeforces.com/contest/2293",
       "time": "2026-12-14T22:35",
+      "oj_type": "CF",
+      "rated": false,
+      "reg": false,
+      "problems": []
+    },
+    {
+      "id": "cf-2296",
+      "oj": "Codeforces",
+      "name": "2026-2027 ICPC, NERC, Northern Eurasia Finals (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
+      "url": "https://codeforces.com/contest/2296",
+      "time": "2026-12-13T16:05",
       "oj_type": "CF",
       "rated": false,
       "reg": false,
