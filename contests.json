@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T12:00:47.768926+08:00",
+  "updated": "2026-12-07T23:58:22.287042+08:00",
   "contests": [
     {
       "id": "cf-2293",
@@ -26,7 +26,7 @@
     {
       "id": "cf-2295",
       "oj": "Codeforces",
-      "name": "Codeforces Round (Div. 3)",
+      "name": "Codeforces Round 1140 (Div. 3)",
       "url": "https://codeforces.com/contest/2295",
       "time": "2026-12-11T22:35",
       "oj_type": "CF",
