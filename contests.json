@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T12:55:07.703376+08:00",
+  "updated": "2026-12-09T00:15:39.517323+08:00",
   "contests": [
     {
       "id": "cf-2297",
@@ -40,28 +40,6 @@
       "name": "Codeforces Round 1140 (Div. 3)",
       "url": "https://codeforces.com/contest/2295",
       "time": "2026-12-11T22:35",
-      "oj_type": "CF",
-      "rated": false,
-      "reg": false,
-      "problems": []
-    },
-    {
-      "id": "cf-2282",
-      "oj": "Codeforces",
-      "name": "Kotlin Heroes: Episode 15",
-      "url": "https://codeforces.com/contest/2282",
-      "time": "2026-12-08T22:35",
-      "oj_type": "CF",
-      "rated": false,
-      "reg": false,
-      "problems": []
-    },
-    {
-      "id": "cf-2291",
-      "oj": "Codeforces",
-      "name": "ICPC 2026 Online Challenge 2 powered by Huawei",
-      "url": "https://codeforces.com/contest/2291",
-      "time": "2026-12-08T19:00",
       "oj_type": "CF",
       "rated": false,
       "reg": false,
