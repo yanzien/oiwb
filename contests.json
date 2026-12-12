@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T19:01:43.145854+08:00",
+  "updated": "2026-12-12T12:25:41.775697+08:00",
   "contests": [
     {
       "id": "cf-2297",
@@ -29,17 +29,6 @@
       "name": "2026-2027 ICPC, NERC, Northern Eurasia Finals (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
       "url": "https://codeforces.com/contest/2296",
       "time": "2026-12-13T16:05",
-      "oj_type": "CF",
-      "rated": false,
-      "reg": false,
-      "problems": []
-    },
-    {
-      "id": "cf-2295",
-      "oj": "Codeforces",
-      "name": "Codeforces Round 1140 (Div. 3)",
-      "url": "https://codeforces.com/contest/2295",
-      "time": "2026-12-11T22:35",
       "oj_type": "CF",
       "rated": false,
       "reg": false,
