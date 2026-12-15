@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T21:50:57.745923+08:00",
+  "updated": "2026-12-15T19:12:19.398571+08:00",
   "contests": [
     {
       "id": "cf-2298",
@@ -13,6 +13,17 @@
       "problems": []
     },
     {
+      "id": "cf-2299",
+      "oj": "Codeforces",
+      "name": "2026-2027 ICPC, SWERC (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
+      "url": "https://codeforces.com/contest/2299",
+      "time": "2026-12-20T17:05",
+      "oj_type": "CF",
+      "rated": false,
+      "reg": false,
+      "problems": []
+    },
+    {
       "id": "cf-2297",
       "oj": "Codeforces",
       "name": "Codeforces Round 1141 (Div. 2)",
@@ -20,17 +31,6 @@
       "time": "2026-12-15T22:35",
       "oj_type": "CF",
       "rated": true,
-      "reg": false,
-      "problems": []
-    },
-    {
-      "id": "cf-2293",
-      "oj": "Codeforces",
-      "name": "Educational Codeforces Round 197 (Rated for Div. 2)",
-      "url": "https://codeforces.com/contest/2293",
-      "time": "2026-12-14T22:35",
-      "oj_type": "CF",
-      "rated": false,
       "reg": false,
       "problems": []
     }
