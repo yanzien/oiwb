@@ -1,14 +1,69 @@
 {
-  "updated": "2026-12-15T19:12:19.398571+08:00",
+  "updated": "2026-12-16T13:09:31.463709+08:00",
   "contests": [
     {
-      "id": "cf-2298",
+      "id": "cf-2301",
       "oj": "Codeforces",
-      "name": "Codeforces Round 1142 (Div. 3)",
-      "url": "https://codeforces.com/contest/2298",
-      "time": "2026-12-22T22:35",
+      "name": "Good Bye 2026",
+      "url": "https://codeforces.com/contest/2301",
+      "time": "2026-12-29T22:35",
+      "oj_type": "CF",
+      "rated": true,
+      "reg": false,
+      "problems": []
+    },
+    {
+      "id": "cf-2300",
+      "oj": "Codeforces",
+      "name": "Codeforces Round (Div. 2)",
+      "url": "https://codeforces.com/contest/2300",
+      "time": "2026-12-26T22:35",
+      "oj_type": "CF",
+      "rated": true,
+      "reg": false,
+      "problems": []
+    },
+    {
+      "id": "cf-2305",
+      "oj": "Codeforces",
+      "name": "Codeforces Round (Div. 3)",
+      "url": "https://codeforces.com/contest/2305",
+      "time": "2026-12-24T22:35",
       "oj_type": "CF",
       "rated": false,
+      "reg": false,
+      "problems": []
+    },
+    {
+      "id": "cf-2302",
+      "oj": "Codeforces",
+      "name": "Codeforces Round (Div. 1)",
+      "url": "https://codeforces.com/contest/2302",
+      "time": "2026-12-22T22:35",
+      "oj_type": "CF",
+      "rated": true,
+      "reg": false,
+      "problems": []
+    },
+    {
+      "id": "cf-2303",
+      "oj": "Codeforces",
+      "name": "Codeforces Round (Div. 2)",
+      "url": "https://codeforces.com/contest/2303",
+      "time": "2026-12-22T22:35",
+      "oj_type": "CF",
+      "rated": true,
+      "reg": false,
+      "problems": []
+    },
+    {
+      "id": "cf-2304",
+      "oj": "Codeforces",
+      "name": "Codeforces Round (Div. 3)",
+      "url": "https://codeforces.com/contest/2304",
+      "time": "2026-12-22T22:35",
+      "oj_type": "CF",
+      "rated": true,
       "reg": false,
       "problems": []
     },
@@ -20,17 +75,6 @@
       "time": "2026-12-20T17:05",
       "oj_type": "CF",
       "rated": false,
-      "reg": false,
-      "problems": []
-    },
-    {
-      "id": "cf-2297",
-      "oj": "Codeforces",
-      "name": "Codeforces Round 1141 (Div. 2)",
-      "url": "https://codeforces.com/contest/2297",
-      "time": "2026-12-15T22:35",
-      "oj_type": "CF",
-      "rated": true,
       "reg": false,
       "problems": []
     }
