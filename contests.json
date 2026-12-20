@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T16:37:11.398804+08:00",
+  "updated": "2026-12-20T23:04:27.751613+08:00",
   "contests": [
     {
       "id": "cf-2307",
@@ -86,17 +86,6 @@
       "time": "2026-12-22T22:35",
       "oj_type": "CF",
       "rated": true,
-      "reg": false,
-      "problems": []
-    },
-    {
-      "id": "cf-2299",
-      "oj": "Codeforces",
-      "name": "2026-2027 ICPC, SWERC (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
-      "url": "https://codeforces.com/contest/2299",
-      "time": "2026-12-20T17:05",
-      "oj_type": "CF",
-      "rated": false,
       "reg": false,
       "problems": []
     }
