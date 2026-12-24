@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T16:21:07.759397+08:00",
+  "updated": "2026-12-24T23:50:38.561266+08:00",
   "contests": [
     {
       "id": "cf-2307",
@@ -42,17 +42,6 @@
       "time": "2026-12-26T22:35",
       "oj_type": "CF",
       "rated": true,
-      "reg": false,
-      "problems": []
-    },
-    {
-      "id": "cf-2305",
-      "oj": "Codeforces",
-      "name": "Codeforces Round 1143 (Div. 3)",
-      "url": "https://codeforces.com/contest/2305",
-      "time": "2026-12-24T22:35",
-      "oj_type": "CF",
-      "rated": false,
       "reg": false,
       "problems": []
     }
