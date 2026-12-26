@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T22:42:24.285749+08:00",
+  "updated": "2026-12-27T03:17:26.826021+08:00",
   "contests": [
     {
       "id": "cf-2307",
@@ -29,17 +29,6 @@
       "name": "Good Bye 2026",
       "url": "https://codeforces.com/contest/2301",
       "time": "2026-12-29T22:35",
-      "oj_type": "CF",
-      "rated": true,
-      "reg": false,
-      "problems": []
-    },
-    {
-      "id": "cf-2300",
-      "oj": "Codeforces",
-      "name": "Codeforces Round 1144 (Div. 2)",
-      "url": "https://codeforces.com/contest/2300",
-      "time": "2026-12-26T22:45",
       "oj_type": "CF",
       "rated": true,
       "reg": false,
