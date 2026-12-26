@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T15:45:36.316819+08:00",
+  "updated": "2026-12-26T22:42:24.285749+08:00",
   "contests": [
     {
       "id": "cf-2307",
@@ -39,7 +39,7 @@
       "oj": "Codeforces",
       "name": "Codeforces Round 1144 (Div. 2)",
       "url": "https://codeforces.com/contest/2300",
-      "time": "2026-12-26T22:35",
+      "time": "2026-12-26T22:45",
       "oj_type": "CF",
       "rated": true,
       "reg": false,
